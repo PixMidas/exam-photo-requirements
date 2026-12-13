@@ -4,6 +4,8 @@ A small, sourced dataset of the file rules that applicant portals enforce on upl
 
 Each row carries its own `last_verified` date. Editais can be rectified and portals change; check the source before relying on a row.
 
+Not an official source. Each row shows the date it was checked. Rules change; always confirm with the issuing body. Provided as is under CC BY 4.0, without warranty.
+
 > **Disclaimer:** Informational only, not an official source, and provided with no warranty. Rules, laws and file sizes change, and this dataset may not reflect the latest change. Always confirm in the official edital or service page before you apply. You are responsible for how you use it.
 
 **Cite this dataset:** PixMidas. Exam and public-service photo and file requirements (mostly Brazil), version 1.0. Zenodo. https://doi.org/10.5281/zenodo.24185961
